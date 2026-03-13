@@ -1,0 +1,188 @@
+{
+  "game_6": {
+    "title": "Boardroom Blitz",
+    "date": "2025-02-12",
+    "gameNo": 6,
+    "groups": {
+      "MYTHOLOGY": {
+        "visible": ["Titan", "Oracle", "Chimera"],
+        "hidden": ["Pantheon"],
+        "theme": "Mythological Figures and Creatures",
+        "color": "#FF6B6B"
+      },
+      "BOARD_GAMES": {
+        "visible": ["Pawn", "Tile", "Meeple"],
+        "hidden": ["Dice"],
+        "theme": "Board Game Pieces",
+        "color": "#96CEB4"
+      },
+      "FABRICS": {
+        "visible": ["Twill", "Chiffon", "Velvet"],
+        "hidden": ["Linen"],
+        "theme": "Types of Fabrics",
+        "color": "#4ECDC4"
+      },
+      "SPORTS": {
+        "visible": ["Vault", "Sprint", "Curveball"],
+        "hidden": ["Dribble"],
+        "theme": "Sports-Related Terms",
+        "color": "#D4D4D4"
+      }
+    }
+  },
+  "game_5": {
+    "title": "Screen & Plate",
+    "date": "2025-01-12",
+    "gameNo": 5,
+    "groups": {
+      "TV_SERIES": {
+        "visible": ["Pilot", "Binge", "Finale"],
+        "hidden": ["Spin-off"],
+        "theme": "TV Show Terminology",
+        "color": "#FF6B6B"
+      },
+      "FOOD": {
+        "visible": ["Grill", "Whisk", "Meringue"],
+        "hidden": ["Pickle"],
+        "theme": "Cooking-Related Words",
+        "color": "#96CEB4"
+      },
+      "JEWELRY": {
+        "visible": ["Bangle", "Pendant", "Carat"],
+        "hidden": ["Brooch"],
+        "theme": "Types of Jewelry",
+        "color": "#4ECDC4"
+      },
+      "CLOUDS": {
+        "visible": ["Stratus", "Nimbus", "Cirrus"],
+        "hidden": ["Cumulus"],
+        "theme": "Types of Clouds",
+        "color": "#D4D4D4"
+      }
+    }
+  },
+  "game_4": {
+    "title": "Across Worlds",
+    "date": "2025-01-11",
+    "gameNo": 4,
+    "groups": {
+      "AFRICAN_GEOGRAPHY": {
+        "visible": ["Sahara", "Nile", "Serengeti"],
+        "hidden": ["Kilimanjaro"],
+        "theme": "Famous African Landmarks",
+        "color": "#FF6B6B"
+      },
+      "TELECOM": {
+        "visible": ["Roaming", "Bandwidth", "Fiber"],
+        "hidden": ["Antenna"],
+        "theme": "Telecommunication Terms",
+        "color": "#96CEB4"
+      },
+      "MANICURE": {
+        "visible": ["Cuticle", "Acrylic", "Buffer"],
+        "hidden": ["Gel"],
+        "theme": "Things Related to Nail Care",
+        "color": "#4ECDC4"
+      },
+      "CAR_SERVICE": {
+        "visible": ["Alignment", "Detailing", "Tread"],
+        "hidden": ["Dipstick"],
+        "theme": "Automobile Maintenance Terms",
+        "color": "#D4D4D4"
+      }
+    }
+  },
+  "game_3": {
+    "title": "All New",
+    "date": "2025-01-10",
+    "gameNo": 3,
+    "groups": {
+      "CATS": {
+        "visible": ["EPOCH", "MOMENT", "ERA"],
+        "hidden": ["SECOND"],
+        "theme": "Words Associated with Time",
+        "color": "#FF6B6B"
+      },
+      "BIRDS": {
+        "visible": ["CHIMERA", "PHOENIX", "GRIFFIN"],
+        "hidden": ["HYDRA"],
+        "theme": "Mythical Creatures",
+        "color": "#96CEB4"
+      },
+      "FISH": {
+        "visible": ["KNOT", "RIBBON", "SHOELACE"],
+        "hidden": ["SCARF"],
+        "theme": "Things You Can Tie",
+        "color": "#4ECDC4"
+      },
+      "PETS": {
+        "visible": ["BLAZE", "EMBER", "FURNACE"],
+        "hidden": ["SCORCH"],
+        "theme": "Words Associated with Heat",
+        "color": "#D4D4D4"
+      }
+    }
+  },
+  "game_2": {
+    "title": "First Week",
+    "date": "2025-01-09",
+    "gameNo": 2,
+    "groups": {
+      "CATS": {
+        "visible": ["SEAWEED", "DOLPHIN", "CORAL","SUBMARINE"],
+        "hidden": [],
+        "theme": "Things Found in Water",
+        "color": "#FF6B6B"
+      },
+      "BIRDS": {
+        "visible": ["CINNAMON", "TURMERIC"],
+        "hidden": ["PAPRIKA", "PEPPER"],
+        "theme": "Spices",
+        "color": "#96CEB4"
+      },
+      "FISH": {
+        "visible": ["AIRPLANE", "KITE"],
+        "hidden": ["SPARROW", "BALLOON"],
+        "theme": "Things That Fly",
+        "color": "#4ECDC4"
+      },
+      "PETS": {
+        "visible": ["SNEAKERS", "SANDALS", "LOAFERS", "BOOTS"],
+        "hidden": [],
+        "theme": "Types of Shoes",
+        "color": "#D4D4D4"
+      }
+    }
+  },
+  "game_1": {
+    "title": "Settling",
+    "date": "2025-01-08",
+    "gameNo": 1,
+    "groups": {
+      "CATS": {
+        "visible": ["VOTE", "DRIVE", "MARRY","GAMBLE"],
+        "hidden": [],
+        "theme": "Things you can do when you turn 18",
+        "color": "#FF6B6B"
+      },
+      "BIRDS": {
+        "visible": ["APOLOGIES", "REGRET"],
+        "hidden": ["FORGIVE", "PARDON"],
+        "theme": "Things you say when you're sorry",
+        "color": "#96CEB4"
+      },
+      "FISH": {
+        "visible": ["PIE", "MUFFIN"],
+        "hidden": ["CUPCAKE", "BROWNIE"],
+        "theme": "Things similar to cake",
+        "color": "#4ECDC4"
+      },
+      "PETS": {
+        "visible": ["PIN", "SYRINGE", "CACTUS", "SEWING"],
+        "hidden": [],
+        "theme": "Needles",
+        "color": "#D4D4D4"
+      }
+    }
+  }
+}
